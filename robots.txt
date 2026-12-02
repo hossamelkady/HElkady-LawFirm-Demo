@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hossamelkady.github.io/HElkady-LawFirm-Demo/sitemap.xml
